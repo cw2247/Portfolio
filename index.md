@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+My name is Cynthia Wu, I am currently studying mechanical engineering at Cornell University. I am interested in biomedical devices and aerospace, and I am looking for opportunities for internships. In my spare time, I enjoy crocheting, photography, and trying new food spots.

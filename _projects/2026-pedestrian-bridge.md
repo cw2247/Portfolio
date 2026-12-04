@@ -1,12 +1,11 @@
 ---
 layout: project
-title: Radio CAD Rendering
-description: Advanced CAD Project
-technologies:
-  - Autodesk Fusion
+title: Pedestrian Bridge Design
+description: Statics Analysis and Design of Lightweight Pedestrian and Small Vehicle Bridge Across Ithaca Gorge
+
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/radio-machine-cad.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+imagealt: Line-art CAD drawing of a vintage lightweight pedestrian bridge
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
