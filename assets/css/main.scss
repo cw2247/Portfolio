@@ -7,3 +7,10 @@ $color_scheme: '{{ site.color_scheme }}';
 
 @import "custom";
 
+.inline-image-c {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
