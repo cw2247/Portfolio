@@ -14,15 +14,11 @@ Below in the image, the top left option shows the truss design I took inspiratio
 
 ![truss examples]({{ "/assets/images/truss-examples.jpg" | relative_url }}){: .inline-image-c style="width: 400px;"}
 
-To start with the bridge analysis, I drew a free body diagram of of the bridge including the vertical reaction forces due to pin and roller supports, and a downward load of 30kN, which is the maximmum vertical load of the bridge from the weight of pedestrians and others. 
-
-I also calculated the reaction force, and they are of equal magnitude due to the symmetry of the truss design.
+Calculations and FBDs with maximum vertical load of 30kN and pin and roller supports
 
 ![bridge fbd]({{ "/assets/images/bridge-fbd.jpg" | relative_url }}){: .inline-image-c style="width: 500px;"}
 
-Then, to figure out all the member forces, I used method of joints to calculate the internal force of each member and whether they were in compression or tension. 
-
-To represent distributed load, each bottom joint receives 4.286kN of load (representing 30kN spreading evenly across the 7 bottom joints).
+Calculation of member forces is shown below. To represent distributed load, each bottom joint receives 4.286kN of load.
 
 ![force member fbd]({{ "/assets/images/force-member-fbd.jpg" | relative_url }}){: .inline-image-c style="width: 500px;"}
 
@@ -34,9 +30,32 @@ In the image below shows the calculations for each force member, as well as a ta
 
 The red highlighted column shows the highest tensile force that a truss member experiences, and the blue highlighted column shows the highest compression force that a member experiences.
 
+Calculations for max stress of structure with FOS of 45, minimal square cross sectional area for trusses, and buckling analysis.
 
-![Photo of old radio]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
+NOTE: the factor of safety currently is a very high amount, and will be further explained in the future consideration section down below. 
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+![factor of safety, stress and buckling calculations]({{ "/assets/images/fos.jpg" | relative_url }}){: .inline-image-c style="width: 400px;"}
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+As a requirement, the bridge cannot deflect more than 25mm. Unit force analysis for deflection is shown below, solving for the minimal cross sectional area that would allow for deflection no more than 25mm.
+
+![unit loading fbd]({{ "/assets/images/unitloadfbd.jpg" | relative_url }}){: .inline-image-c style="width: 400px;"}
+
+![unit loading calculations]({{ "/assets/images/unitloadingcalcs.jpg" | relative_url }}){: .inline-image-c style="width: 400px;"}
+
+![Amin unit loading]({{ "/assets/images/unitloadingA.jpg" | relative_url }}){: .inline-image-c style="width: 400px;"}
+
+The A<sub>min</sub> came out to be 0.0000791 m<sup>2</sup>. Correspondingly, the side lengths were 0.0089m. This number was a lot smaller than the minimal cross section calculated earlier from the tensile load, so the area calculated earlier will be used for our trusses.
+
+For weight concerns, all trusses will be constructed with structural steel, and the walkway will be built with douglas-fir wood with a density of 510 kg/m<sup>3</sup>. Below shows final weight calculations and bridge design.
+
+
+
+![final bridge]({{ "/assets/images/finalbridge.jpg" | relative_url }}){: .inline-image-c style="width: 400px;"}
+
+![bridge weight]({{ "/assets/images/bridgeweight.jpg" | relative_url }}){: .inline-image-c style="width: 400px;"}
+
+The final weight of the bridge came out to be 9515.02kg, which puts it in the lightweight steel pedestrian bridge category.
+
+Future Considerations:
+
+The factor of safety (FOS) was amplified as a FOS of 2 would lead to an extremely small cross sectional area. In the future, more materials should be considered so the factor fo safety is in a reasonable range with a realistic cross sectional area. In addition, sealants should also be considered for the bridge to account for any thermal expansion/contraction.
