@@ -14,7 +14,7 @@ Below in the image, the top left option shows the truss design I took inspiratio
 
 ![truss examples]({{ "/assets/images/truss-examples.jpg" | relative_url }}){: .inline-image-c style="width: 400px;"}
 
-Calculations and FBDs with maximum vertical load of 30kN and pin and roller supports
+Calculations and FBDs with maximum vertical load of 30 kN and pin and roller supports
 
 ![bridge fbd]({{ "/assets/images/bridge-fbd.jpg" | relative_url }}){: .inline-image-c style="width: 500px;"}
 
